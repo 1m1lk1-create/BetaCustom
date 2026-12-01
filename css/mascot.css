@@ -1,0 +1,70 @@
+#mascot{
+  --w:clamp(88px,22vw,150px);
+  --pink:#d646e2;
+  --m-sprite:url("../assets/mascot/sprite.webp");
+  position:fixed;right:clamp(8px,2vw,28px);bottom:96px;z-index:30;pointer-events:none;
+  display:flex;flex-direction:column;align-items:flex-end;
+  font:14px/1.4 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;color:#f6d9ff;
+}
+#mascot *{box-sizing:border-box}
+#mascot button{font:inherit;color:inherit;margin:0;padding:0;border:0;background:none;cursor:pointer}
+
+/* облачко */
+#mascot .m-bubble{
+  position:relative;display:flex;align-items:center;gap:10px;
+  max-width:min(250px,calc(100vw - 24px));margin:0 4px 24px 0;padding:10px 14px 10px 10px;
+  background:#1a0b24;border:1px solid rgba(214,70,226,.7);border-radius:14px;
+  box-shadow:0 0 18px rgba(190,30,170,.3);
+  opacity:0;visibility:hidden;transform:translateY(6px);
+  transition:opacity .25s,transform .25s,visibility 0s .25s;
+}
+#mascot .m-bubble.show{opacity:1;visibility:visible;transform:none;transition:opacity .25s,transform .25s}
+#mascot .m-bubble::after{ /* хвостик */
+  content:"";position:absolute;right:calc(var(--w) * .40);bottom:-7px;width:12px;height:12px;
+  background:#1a0b24;border:solid rgba(214,70,226,.7);border-width:0 1px 1px 0;transform:rotate(45deg);
+}
+#mascot .m-face{width:46px;height:46px;object-fit:contain;flex:none}
+#mascot .m-text{overflow-wrap:anywhere}
+
+/* спрайт: без фона, парит */
+#mascot .m-wrap{position:relative}
+#mascot .m-card{
+  display:block;width:var(--w);aspect-ratio:608/941;
+  background:var(--m-sprite) center/contain no-repeat;
+  filter:drop-shadow(0 0 10px rgba(205,45,190,.45));
+  transform-origin:50% 90%;
+  animation:m-float 5.5s ease-in-out infinite;
+}
+#mascot .m-card:hover,#mascot .m-card:focus-visible{filter:drop-shadow(0 0 16px rgba(240,90,230,.75))}
+@keyframes m-float{
+  0%,100%{transform:translateY(0) rotate(-1deg)}
+  50%{transform:translateY(-12px) rotate(1deg)}
+}
+#mascot .m-close{
+  position:absolute;top:4%;right:2%;width:22px;height:22px;border-radius:50%;
+  background:rgba(13,5,16,.72);color:#f6d9ff;font-size:15px;line-height:22px;text-align:center;
+  opacity:0;transition:opacity .2s;
+}
+#mascot .m-wrap:hover .m-close,#mascot .m-close:focus-visible{opacity:1}
+@media (hover:none){#mascot .m-close{opacity:.7}}
+
+/* свёрнутый вид: кружок с её лицом */
+#mascot .m-mini{
+  display:none;width:52px;height:52px;margin:0 0 10px;border-radius:50%;
+  background:#1a0b24 var(--m-sprite) -51px -35px/137px auto no-repeat;
+  box-shadow:0 0 0 1px rgba(214,70,226,.7),0 0 16px rgba(190,30,170,.4);
+}
+#mascot[data-state="min"] .m-wrap,#mascot[data-state="min"] .m-bubble{display:none}
+#mascot[data-state="min"] .m-mini{display:block}
+
+@media (prefers-reduced-motion:reduce){#mascot *{transition:none!important;animation:none!important}}
+
+/* ── Альфа: встраивание в сайт ── */
+#mascot .m-wrap,#mascot .m-bubble,#mascot .m-mini{pointer-events:auto}
+#mascot .m-body{display:flex;flex-direction:column;gap:1px;min-width:0}
+#mascot .m-name{font-size:10px;letter-spacing:.08em;text-transform:uppercase;color:#d646e2;font-weight:700}
+#fabHost:not(:empty) ~ #mascot{bottom:170px}
+@media(min-width:840px){
+  #mascot{--w:clamp(120px,12vw,170px);bottom:14px}
+  #fabHost:not(:empty) ~ #mascot{bottom:100px}
+}
