@@ -222,7 +222,8 @@ function render(){
     return;
   }
   if(booting){
-    document.getElementById('app').innerHTML = `<div class="boot muted">${esc(t('loading'))}</div>`;
+    const app0 = document.getElementById('app');
+    if(!app0.querySelector('.boot')) app0.innerHTML = `<div class="boot"><img class="boot-face" src="assets/mascot/faces/${window.BOOT_FACE || 'peace'}.webp" alt="${esc(t('loading'))}"></div>`;
     document.getElementById('navHost').innerHTML = ''; document.getElementById('fabHost').innerHTML = '';
     return;
   }

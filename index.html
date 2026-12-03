@@ -27,7 +27,11 @@
   <button class="ib hidden" id="logoutBtn" aria-label="logout"></button>
 </header>
 
-<main id="app"></main>
+<main id="app"><div class="boot"><img class="boot-face" id="bootFace" alt=""></div></main>
+<script>
+/* случайное лицо Альфы для экрана загрузки (показывается ещё до загрузки скриптов) */
+(function(){var f=['peace','shades','peek','heart','sleep'];var n=f[Math.floor(Math.random()*f.length)];window.BOOT_FACE=n;document.getElementById('bootFace').src='assets/mascot/faces/'+n+'.webp';})();
+</script>
 <div id="navHost"></div>
 <div id="fabHost"></div>
 <div class="lb hidden" id="lb" onclick="this.classList.add('hidden')"><img id="lbImg" alt=""></div>
