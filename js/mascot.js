@@ -25,6 +25,16 @@
  ],
  "hello": [
   {
+   "e": "shades",
+   "ru": "Я Альфа, капитан Астры. Добро пожаловать на борт!",
+   "en": "I’m Alpha, captain of Astra. Welcome aboard!"
+  },
+  {
+   "e": "heart",
+   "ru": "Астра на связи. Капитан на посту, можно рисовать.",
+   "en": "Astra online. Captain on deck, you may draw."
+  },
+  {
    "e": "peace",
    "ru": "Привет. Я Альфа, буду тут рядом.",
    "en": "Hi. I’m Alpha, I’ll be hanging around here."

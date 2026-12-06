@@ -1,5 +1,5 @@
   :root{
-    --disp:'Chango','Cooper Black','Bookman Old Style',Georgia,serif;
+    --disp:'Lora',Georgia,serif;
     --body:'Rubik',system-ui,Segoe UI,Roboto,sans-serif;
     --bow:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 160 26'%3E%3Cg fill='none' stroke='black' stroke-width='2.2' stroke-linecap='round'%3E%3Cpath d='M18 13C12 2 2 5 5 14c3 9 12 6 13-1z'/%3E%3Cpath d='M18 13c6-11 16-8 13 1-3 9-12 6-13-1z'/%3E%3Cpath d='M18 13c-6 6-8 9-9 12M18 13c6 6 8 9 9 12'/%3E%3Cpath d='M32 15c26 8 34-12 58-4 14 5 22-6 30-1 5 4-1 8-4 5-3-3 3-8 12-6 20 4 22 5 32 3'/%3E%3C/g%3E%3C/svg%3E");
     --r-win:34px; --shadow:5px 7px 0 rgba(0,0,0,.55); --border:0px solid transparent;
@@ -7,104 +7,13 @@
     --fab-bg:#bb7935; --fab-fg:#261b15; --fab-bd:0 solid transparent; --fab-sh:4px 5px 0 rgba(0,0,0,.6);
     --av-bg:#bb7935; --av-fg:#261b15;
   }
-  /* ======= ТЕМА 1: «Ковёр 70-х» (палитра Heath / Italy Ochre / Oil / Willow Grove / Night) ======= */
-  html[data-theme="rug"] body{
-    background-color:#1a1210;background-size:820px;background-attachment:fixed;
-    background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 800 800'%3E%3Crect width='800' height='800' fill='%231a1210'/%3E%3Crect x='30' y='40' width='420' height='90' rx='40' fill='%23bb7935'/%3E%3Ccircle cx='560' cy='230' r='190' fill='%236a7568'/%3E%3Cpath d='M370 230a190 190 0 0 0 380 0z' fill='%23e8ddb5'/%3E%3Crect x='0' y='300' width='300' height='380' rx='30' fill='%2359150e'/%3E%3Cpath d='M300 420q140-60 200 120t-120 200H300z' fill='%23a0481f'/%3E%3Crect x='560' y='520' width='90' height='280' fill='%23bb7935'/%3E%3Ccircle cx='120' cy='710' r='90' fill='%236a7568'/%3E%3Cpath d='M0 770q200-80 420-20' stroke='%23e8ddb5' stroke-width='14' fill='none'/%3E%3C/svg%3E")}
-  html[data-theme="rug"] .v-heath {--bg:#59150e;--fg:#ebdcc2;--ti:#bb7935;--acc:#bb7935;--on-acc:#261b15}
-  html[data-theme="rug"] .v-ochre {--bg:#bb7935;--fg:#261b15;--ti:#59150e;--acc:#59150e;--on-acc:#f3e3c4}
-  html[data-theme="rug"] .v-oil   {--bg:#261b15;--fg:#ddd3bf;--ti:#9aa797;--acc:#bb7935;--on-acc:#261b15}
-  html[data-theme="rug"] .v-willow{--bg:#6a7568;--fg:#14100d;--ti:#261b15;--acc:#261b15;--on-acc:#e3e8dc}
-  html[data-theme="rug"] .v-night {--bg:#08080a;--fg:#e4dccb;--ti:#bb7935;--acc:#bb7935;--on-acc:#08080a}
 
-  /* ======= ТЕМА 2: «Баухаус» (красный / чёрный / кремовый) ======= */
-  html[data-theme="bauhaus"]{--r-win:20px;--shadow:6px 6px 0 #141414;--border:3px solid #141414;--fab-bg:#e5432b;--fab-fg:#fff;--fab-bd:3px solid #141414;--fab-sh:5px 5px 0 #141414;--av-bg:#e5432b;--av-fg:#fff;
-    --bow:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 160 26'%3E%3Ccircle cx='12' cy='13' r='10'/%3E%3Cpath d='M30 23L42 3l12 20z'/%3E%3Crect x='64' y='11' width='96' height='4'/%3E%3C/svg%3E")}
-  html[data-theme="bauhaus"] body{
-    background-color:#f2ecdd;background-size:700px;background-attachment:fixed;
-    background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 700 700'%3E%3Crect width='700' height='700' fill='%23f2ecdd'/%3E%3Cpolygon points='50,90 210,20 270,150 110,220' fill='%23e5432b'/%3E%3Cpath d='M330 0h370v370z' fill='%23141414'/%3E%3Ccircle cx='540' cy='540' r='110' fill='%23141414'/%3E%3Ccircle cx='430' cy='620' r='40' fill='%23e5432b'/%3E%3Cpath d='M0 440L250 700' stroke='%23e5432b' stroke-width='64'/%3E%3Cpath d='M30 330h230M30 350h230M30 370h230' stroke='%23141414' stroke-width='8'/%3E%3Ccircle cx='330' cy='300' r='26' fill='%23141414'/%3E%3C/svg%3E")}
-  html[data-theme="bauhaus"] .v-heath {--bg:#141414;--fg:#f4eedf;--ti:#e5432b;--acc:#e5432b;--on-acc:#ffffff}
-  html[data-theme="bauhaus"] .v-ochre {--bg:#e5432b;--fg:#141414;--ti:#f4eedf;--acc:#141414;--on-acc:#f4eedf}
-  html[data-theme="bauhaus"] .v-oil   {--bg:#f4eedf;--fg:#141414;--ti:#e5432b;--acc:#141414;--on-acc:#f4eedf}
-  html[data-theme="bauhaus"] .v-willow{--bg:#fbf8f0;--fg:#141414;--ti:#141414;--acc:#e5432b;--on-acc:#ffffff}
-  html[data-theme="bauhaus"] .v-night {--bg:#141414;--fg:#f4eedf;--ti:#f4eedf;--acc:#e5432b;--on-acc:#ffffff}
 
-  /* ======= ТЕМА: Пурпур и золото ======= */
-  html[data-theme="royal"]{--disp:'Cormorant Garamond',Georgia,serif;--disp-w:700;--r-win:22px;--r-in:12px;--shadow:0 12px 28px rgba(0,0,0,.55);--border:1px solid rgba(199,148,14,.55);--bow:url("data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A//www.w3.org/2000/svg%27%20viewBox%3D%270%200%20160%2026%27%3E%3Cpath%20d%3D%27M0%2013h64M96%2013h64%27%20stroke%3D%27black%27%20stroke-width%3D%271.6%27/%3E%3Cpath%20d%3D%27M80%202l11%2011-11%2011-11-11z%27/%3E%3Ccircle%20cx%3D%2756%27%20cy%3D%2713%27%20r%3D%272.2%27/%3E%3Ccircle%20cx%3D%27104%27%20cy%3D%2713%27%20r%3D%272.2%27/%3E%3C/svg%3E");--fab-bg:#c7940e;--fab-fg:#1f0035;--fab-sh:0 6px 18px rgba(0,0,0,.6);--av-bg:#c7940e;--av-fg:#1f0035}
-  html[data-theme="royal"] body{background-color:#1f0035;background-attachment:fixed;background-image:repeating-linear-gradient(0deg,transparent 0 380px,#c7940e 380px 383px,#5a0060 383px 391px,transparent 391px 520px),linear-gradient(rgba(255,255,255,.03) 1px,transparent 1px) 0 0/22px 22px,linear-gradient(90deg,rgba(255,255,255,.03) 1px,transparent 1px) 0 0/22px 22px,linear-gradient(160deg,#390040,#1f0035 55%,#14001f)}
-  html[data-theme="royal"] .v-heath{--bg:#390040;--fg:#f0e3c2;--ti:#c7940e;--acc:#c7940e;--on-acc:#1f0035}
-  html[data-theme="royal"] .v-ochre{--bg:#c7940e;--fg:#1f0035;--ti:#390040;--acc:#390040;--on-acc:#f4e5b8}
-  html[data-theme="royal"] .v-oil{--bg:#1f0035;--fg:#e6d9f0;--ti:#c7940e;--acc:#c7940e;--on-acc:#1f0035}
-  html[data-theme="royal"] .v-willow{--bg:#5a0060;--fg:#f5e9d0;--ti:#f0c850;--acc:#c7940e;--on-acc:#1f0035}
-  html[data-theme="royal"] .v-night{--bg:#14001f;--fg:#e9ddf3;--ti:#c7940e;--acc:#c7940e;--on-acc:#14001f}
-  html[data-theme="royal"] .win{box-shadow:var(--shadow),inset 0 0 0 1px rgba(255,255,255,.04)}
-  html[data-theme="royal"] .hd{letter-spacing:.05em;text-shadow:none;font-size:2.1rem}
-  html[data-theme="royal"] .mode .info b{text-shadow:none;font-size:1.5rem}
-  html[data-theme="royal"] .logo{text-shadow:none;letter-spacing:.04em;font-size:1.7rem}
 
-  /* ======= ТЕМА: Золото и бордо ======= */
-  html[data-theme="gold"]{--disp:'Cormorant Garamond',Georgia,serif;--disp-w:700;--r-win:14px;--r-in:6px;--r-btn:8px;--r-bar:18px;--shadow:0 12px 28px rgba(0,0,0,.6);--border:1px solid rgba(210,159,34,.55);--bow:url("data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A//www.w3.org/2000/svg%27%20viewBox%3D%270%200%20160%2026%27%3E%3Cpath%20d%3D%27M0%2013h64M96%2013h64%27%20stroke%3D%27black%27%20stroke-width%3D%271.6%27/%3E%3Cpath%20d%3D%27M80%202l11%2011-11%2011-11-11z%27/%3E%3Ccircle%20cx%3D%2756%27%20cy%3D%2713%27%20r%3D%272.2%27/%3E%3Ccircle%20cx%3D%27104%27%20cy%3D%2713%27%20r%3D%272.2%27/%3E%3C/svg%3E");--fab-bg:#d29f22;--fab-fg:#19171b;--fab-sh:0 6px 18px rgba(0,0,0,.6);--av-bg:#d29f22;--av-fg:#19171b}
-  html[data-theme="gold"] body{background-color:#19171b;background-attachment:fixed;background-image:repeating-linear-gradient(0deg,transparent 0 380px,#d29f22 380px 383px,#5d0018 383px 391px,transparent 391px 520px),radial-gradient(ellipse at top,#2a2a2d,transparent 60%),linear-gradient(#19171b,#121113)}
-  html[data-theme="gold"] .v-heath{--bg:#5d0018;--fg:#f1e4c6;--ti:#d29f22;--acc:#d29f22;--on-acc:#19171b}
-  html[data-theme="gold"] .v-ochre{--bg:#d29f22;--fg:#19171b;--ti:#5d0018;--acc:#19171b;--on-acc:#f1e4c6}
-  html[data-theme="gold"] .v-oil{--bg:#252628;--fg:#e7e2d5;--ti:#d29f22;--acc:#d29f22;--on-acc:#19171b}
-  html[data-theme="gold"] .v-willow{--bg:#34363a;--fg:#ede7d6;--ti:#e0b34a;--acc:#5d0018;--on-acc:#f1e4c6}
-  html[data-theme="gold"] .v-night{--bg:#19171b;--fg:#e7e2d5;--ti:#d29f22;--acc:#d29f22;--on-acc:#19171b}
-  html[data-theme="gold"] .win{box-shadow:var(--shadow),inset 0 0 0 1px rgba(255,255,255,.04)}
-  html[data-theme="gold"] .hd{letter-spacing:.05em;text-shadow:none;font-size:2.1rem}
-  html[data-theme="gold"] .mode .info b{text-shadow:none;font-size:1.5rem}
-  html[data-theme="gold"] .logo{text-shadow:none;letter-spacing:.04em;font-size:1.7rem}
 
-  /* ======= ТЕМА: Фруктовый зигзаг ======= */
-  html[data-theme="chevron"]{--disp:'Fredoka',Rubik,sans-serif;--disp-w:600;--r-win:30px;--shadow:4px 6px 0 rgba(0,0,0,.28);--border:0 solid transparent;--bow:url("data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A//www.w3.org/2000/svg%27%20viewBox%3D%270%200%20160%2026%27%3E%3Cpath%20d%3D%27M4%2020L20%206l16%2014%2016-14%2016%2014%2016-14%2016%2014%2016-14%2016%2014%27%20fill%3D%27none%27%20stroke%3D%27black%27%20stroke-width%3D%274%27%20stroke-linejoin%3D%27round%27%20stroke-linecap%3D%27round%27/%3E%3C/svg%3E");--fab-bg:#ad4e2e;--fab-fg:#fff1d6;--fab-sh:4px 5px 0 rgba(0,0,0,.35);--av-bg:#f1b255;--av-fg:#3b1d10}
-  html[data-theme="chevron"] body{background-color:#56656c;background-attachment:fixed;background-size:300px;background-image:url("data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A//www.w3.org/2000/svg%27%20width%3D%27200%27%20height%3D%27160%27%20viewBox%3D%270%200%20200%20160%27%3E%3Crect%20width%3D%27200%27%20height%3D%27160%27%20fill%3D%27%2356656C%27/%3E%3Cg%20fill%3D%27none%27%20stroke-width%3D%2740%27%3E%3Cpath%20d%3D%27M-50%2020L0%2060L50%2020L100%2060L150%2020L200%2060L250%2020%27%20stroke%3D%27%23D15A30%27/%3E%3Cpath%20d%3D%27M-50%2060L0%20100L50%2060L100%20100L150%2060L200%20100L250%2060%27%20stroke%3D%27%23F1B255%27/%3E%3Cpath%20d%3D%27M-50%20100L0%20140L50%20100L100%20140L150%20100L200%20140L250%20100%27%20stroke%3D%27%23C8C078%27/%3E%3Cpath%20d%3D%27M-50%20140L0%20180L50%20140L100%20180L150%20140L200%20180L250%20140%27%20stroke%3D%27%2356656C%27/%3E%3Cpath%20d%3D%27M-50%20-20L0%2020L50%20-20L100%2020L150%20-20L200%2020L250%20-20%27%20stroke%3D%27%2356656C%27/%3E%3C/g%3E%3Cg%3E%3Ccircle%20cx%3D%2730%27%20cy%3D%2750%27%20r%3D%279%27%20fill%3D%27%23C8C078%27/%3E%3Ccircle%20cx%3D%27130%27%20cy%3D%2730%27%20r%3D%279%27%20fill%3D%27%23AD4E2E%27/%3E%3Ccircle%20cx%3D%2780%27%20cy%3D%2785%27%20r%3D%279%27%20fill%3D%27%23AD4E2E%27/%3E%3Ccircle%20cx%3D%27170%27%20cy%3D%2792%27%20r%3D%279%27%20fill%3D%27%23F1B255%27/%3E%3Ccircle%20cx%3D%2740%27%20cy%3D%27128%27%20r%3D%279%27%20fill%3D%27%23D15A30%27/%3E%3Ccircle%20cx%3D%27125%27%20cy%3D%27135%27%20r%3D%279%27%20fill%3D%27%23C8C078%27/%3E%3Ccircle%20cx%3D%27185%27%20cy%3D%27150%27%20r%3D%277%27%20fill%3D%27%23AD4E2E%27/%3E%3C/g%3E%3C/svg%3E")}
-  html[data-theme="chevron"] .v-heath{--bg:#ad4e2e;--fg:#fbebd0;--ti:#f1b255;--acc:#f1b255;--on-acc:#3b1a0f}
-  html[data-theme="chevron"] .v-ochre{--bg:#f1b255;--fg:#3b1d10;--ti:#ad4e2e;--acc:#ad4e2e;--on-acc:#fff1d6}
-  html[data-theme="chevron"] .v-oil{--bg:#56656c;--fg:#f6f2dc;--ti:#c8c078;--acc:#c8c078;--on-acc:#2e383c}
-  html[data-theme="chevron"] .v-willow{--bg:#c8c078;--fg:#2c2b14;--ti:#ad4e2e;--acc:#d15a30;--on-acc:#ffffff}
-  html[data-theme="chevron"] .v-night{--bg:#d15a30;--fg:#fff1dd;--ti:#f6e7a8;--acc:#56656c;--on-acc:#ffffff}
-  html[data-theme="chevron"] .hd,html[data-theme="chevron"] .mode .info b,html[data-theme="chevron"] .logo{text-shadow:1px 2px 0 rgba(0,0,0,.18);letter-spacing:.01em}
 
-  /* ======= ТЕМА: Алый и ночь ======= */
-  html[data-theme="crimson"]{--disp:'Playfair Display',Georgia,serif;--disp-w:700;--r-win:18px;--r-in:14px;--shadow:0 10px 30px rgba(0,0,0,.55);--border:1px solid rgba(255,255,255,.09);--bow:url("data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A//www.w3.org/2000/svg%27%20viewBox%3D%270%200%20160%2026%27%3E%3Cpath%20d%3D%27M0%2011h66M94%2011h66%27%20stroke%3D%27black%27%20stroke-width%3D%272%27/%3E%3Ccircle%20cx%3D%2780%27%20cy%3D%2711%27%20r%3D%278%27/%3E%3Cpath%20d%3D%27M80%2018c-3%203-3%207%200%208%203-1%203-5%200-8z%27/%3E%3C/svg%3E");--fab-bg:#ec0123;--fab-fg:#fff;--fab-sh:0 0 24px rgba(236,1,35,.6);--av-bg:#ec0123;--av-fg:#fff}
-  html[data-theme="crimson"] body{background-color:#0c011f;background-attachment:fixed;background-image:radial-gradient(ellipse at 85% 8%,rgba(236,1,35,.5),transparent 45%),radial-gradient(ellipse at 15% 92%,rgba(171,1,32,.45),transparent 50%),radial-gradient(ellipse at 50% 50%,rgba(109,1,34,.25),transparent 60%),linear-gradient(#0c011f,#12001a)}
-  html[data-theme="crimson"] .v-heath{--bg:#6d0122;--fg:#fbe3e8;--ti:#ffc2cc;--acc:#ec0123;--on-acc:#ffffff}
-  html[data-theme="crimson"] .v-ochre{--bg:#ec0123;--fg:#ffffff;--ti:#0c011f;--acc:#0c011f;--on-acc:#ffe8ec}
-  html[data-theme="crimson"] .v-oil{--bg:#2b0128;--fg:#f3d9e4;--ti:#ff3b58;--acc:#ec0123;--on-acc:#ffffff}
-  html[data-theme="crimson"] .v-willow{--bg:#ab0120;--fg:#ffe8ec;--ti:#ffc2cc;--acc:#0c011f;--on-acc:#ffe8ec}
-  html[data-theme="crimson"] .v-night{--bg:#0c011f;--fg:#e8ddf0;--ti:#ff3b58;--acc:#ec0123;--on-acc:#ffffff}
-  html[data-theme="crimson"] .win{background:color-mix(in srgb,var(--bg) 86%,transparent);-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px)}
-  html[data-theme="crimson"] .hd,html[data-theme="crimson"] .mode .info b,html[data-theme="crimson"] .logo{text-shadow:none}
 
-  /* ======= ТЕМА: Сплат-фест ======= */
-  html[data-theme="splat"]{--disp:'Bungee',Rubik,sans-serif;--disp-w:400;--r-win:6px;--r-in:4px;--r-btn:4px;--r-bar:16px;--shadow:8px 8px 0 #000;--border:4px solid #000;--bow:url("data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A//www.w3.org/2000/svg%27%20viewBox%3D%270%200%20160%2026%27%3E%3Ccircle%20cx%3D%2710%27%20cy%3D%2713%27%20r%3D%278%27/%3E%3Ccircle%20cx%3D%2730%27%20cy%3D%278%27%20r%3D%274%27/%3E%3Ccircle%20cx%3D%2740%27%20cy%3D%2718%27%20r%3D%273%27/%3E%3Cpath%20d%3D%27M52%2024L68%202h9L61%2024zM84%2024L100%202h9L93%2024zM116%2024L132%202h9L125%2024z%27/%3E%3C/svg%3E");--fab-bg:#b7ff1a;--fab-fg:#000;--fab-bd:4px solid #000;--fab-sh:5px 5px 0 #000;--av-bg:#ff2e93;--av-fg:#000}
-  html[data-theme="splat"] body{background-color:#0a0a0a;background-attachment:fixed;background-image:radial-gradient(rgba(0,0,0,.28) 1.6px,transparent 2px),repeating-linear-gradient(115deg,#ff2e93 0 170px,#0a0a0a 170px 182px,#6c2bff 182px 352px,#0a0a0a 352px 364px,#b7ff1a 364px 534px,#0a0a0a 534px 546px,#ff8a00 546px 716px,#0a0a0a 716px 728px);background-size:12px 12px,auto}
-  html[data-theme="splat"] .v-heath{--bg:#ff2e93;--fg:#14000c;--ti:#ffffff;--acc:#b7ff1a;--on-acc:#000000}
-  html[data-theme="splat"] .v-ochre{--bg:#ff8a00;--fg:#120700;--ti:#ffffff;--acc:#000000;--on-acc:#b7ff1a}
-  html[data-theme="splat"] .v-oil{--bg:#6c2bff;--fg:#ffffff;--ti:#b7ff1a;--acc:#b7ff1a;--on-acc:#000000}
-  html[data-theme="splat"] .v-willow{--bg:#b7ff1a;--fg:#0a1200;--ti:#6c2bff;--acc:#000000;--on-acc:#b7ff1a}
-  html[data-theme="splat"] .v-night{--bg:#111111;--fg:#ffffff;--ti:#ff2e93;--acc:#ff2e93;--on-acc:#000000}
-  html[data-theme="splat"] .hd,html[data-theme="splat"] .mode .info b,html[data-theme="splat"] .logo{text-shadow:3px 3px 0 #000;letter-spacing:.02em}
-  html[data-theme="splat"] .hd{font-size:1.7rem}
-  html[data-theme="splat"] .logo{font-size:1.2rem}
-  html[data-theme="splat"] .mode .info b{font-size:1.2rem}
-  html[data-theme="splat"] input,html[data-theme="splat"] select,html[data-theme="splat"] textarea{border-width:3px}
-  html[data-theme="splat"] .mode:hover{transform:translate(-3px,-3px) rotate(-1deg)}
-  html[data-theme="splat"] .card.win::after{content:'';position:absolute;inset:0 0 0 52%;border-radius:inherit;background:radial-gradient(circle,currentColor 1.6px,transparent 2.1px) 0 0/10px 10px;opacity:.2;-webkit-mask-image:linear-gradient(90deg,transparent,#000);mask-image:linear-gradient(90deg,transparent,#000);pointer-events:none}
 
-  /* ======= ТЕМА: Баннеры ======= */
-  html[data-theme="banner"]{--disp:'Kaushan Script',cursive;--disp-w:400;--r-win:10px;--r-in:8px;--r-btn:8px;--r-bar:16px;--shadow:9px 9px 0 rgba(0,0,0,.28);--border:0 solid transparent;--bow:url("data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A//www.w3.org/2000/svg%27%20viewBox%3D%270%200%20160%2026%27%3E%3Ccircle%20cx%3D%279%27%20cy%3D%2713%27%20r%3D%277%27/%3E%3Ccircle%20cx%3D%2728%27%20cy%3D%2713%27%20r%3D%275.5%27/%3E%3Ccircle%20cx%3D%2744%27%20cy%3D%2713%27%20r%3D%274%27/%3E%3Ccircle%20cx%3D%2757%27%20cy%3D%2713%27%20r%3D%273%27/%3E%3Ccircle%20cx%3D%2768%27%20cy%3D%2713%27%20r%3D%272%27/%3E%3Ccircle%20cx%3D%2777%27%20cy%3D%2713%27%20r%3D%271.2%27/%3E%3C/svg%3E");--fab-bg:#e6194b;--fab-fg:#fff;--fab-sh:5px 5px 0 rgba(0,0,0,.3);--av-bg:#ff2d6b;--av-fg:#fff}
-  html[data-theme="banner"] body{background-color:#f6f7fb;background-attachment:fixed;background-image:radial-gradient(rgba(0,0,0,.09) 1.4px,transparent 1.8px);background-size:12px 12px;color:#1b1b1f}
-  html[data-theme="banner"] .v-heath{--bg:#ffd60a;--fg:#1b1b1b;--ti:#e6194b;--acc:#e6194b;--on-acc:#ffffff}
-  html[data-theme="banner"] .v-ochre{--bg:#12c28d;--fg:#06251c;--ti:#ffffff;--acc:#06251c;--on-acc:#ffffff}
-  html[data-theme="banner"] .v-oil{--bg:#1b1b1f;--fg:#f2f2f2;--ti:#ff2d6b;--acc:#ff2d6b;--on-acc:#ffffff}
-  html[data-theme="banner"] .v-willow{--bg:#e8ecf4;--fg:#1a2340;--ti:#1e4dff;--acc:#1e4dff;--on-acc:#ffffff}
-  html[data-theme="banner"] .v-night{--bg:#1e4dff;--fg:#ffffff;--ti:#ffd60a;--acc:#ffd60a;--on-acc:#1b1b1f}
-  html[data-theme="banner"] .hd{font-size:2.5rem;text-shadow:none;letter-spacing:0}
-  html[data-theme="banner"] .logo{font-size:1.9rem;text-shadow:none}
-  html[data-theme="banner"] .mode .info b{font-size:1.7rem;text-shadow:none}
-  html[data-theme="banner"] .card.win{border-radius:6px 30px 6px 30px}
-  html[data-theme="banner"] .card.win::after{content:'';position:absolute;inset:0 0 0 52%;border-radius:inherit;background:radial-gradient(circle,currentColor 1.6px,transparent 2.1px) 0 0/10px 10px;opacity:.2;-webkit-mask-image:linear-gradient(90deg,transparent,#000);mask-image:linear-gradient(90deg,transparent,#000);pointer-events:none}
 
   *{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
   html{font-size:16px}
@@ -340,13 +249,6 @@
   .ftile .ff{fill:color-mix(in srgb,var(--fg) 12%,transparent)}
   .etile .emb{position:static;transform:none;width:46px;height:46px;filter:none}
   .etile .txt{height:46px;display:flex;align-items:center}
-  html[data-theme="bauhaus"] .fr .fl{stroke:#141414;stroke-width:4}
-  html[data-theme="splat"] .fr .fl{stroke:#000;stroke-width:5}
-  html[data-theme="splat"] .fr .fl2{stroke:var(--acc);stroke-width:2}
-  html[data-theme="banner"] .fr .fl{stroke:#1b1b1f;stroke-width:4}
-  html[data-theme="crimson"] .fr{filter:drop-shadow(0 0 10px color-mix(in srgb,var(--acc) 55%,transparent))}
-  html[data-theme="crimson"] .fr .fl{stroke:var(--acc)}
-  html[data-theme="chevron"] .fr .fl{stroke-width:3.5}
 
   /* ===== Курсор мыши (задаётся темой через переменные --cur / --cur-p) ===== */
   *{cursor:var(--cur,auto)}
@@ -375,3 +277,126 @@
     nav button{min-width:0;flex:1 1 0;font-size:.58rem;letter-spacing:.02em;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
     nav .pill{width:46px}
   }
+
+@media(max-width:430px){nav button{font-size:.5rem;letter-spacing:0}}
+
+/* ======= ТЕМА «Астра» (Midnight Scholar): ink navy / black plum / burnt sienna / antique gold / old paper ======= */
+html[data-theme="astra"]{--disp:'Lora',Georgia,serif;--disp-w:600;--r-win:34px 34px 16px 16px;--r-in:14px;--r-btn:12px;--r-bar:24px;--shadow:0 12px 30px rgba(6,10,16,.55);--border:1px solid rgba(184,154,106,.42);--bow:url("data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%27%20viewBox%3D%270%200%20160%2026%27%3E%3Cpath%20d%3D%27M0%2013h62M98%2013h62%27%20stroke%3D%27black%27%20stroke-width%3D%271.6%27%2F%3E%3Cpath%20d%3D%27M80%201Q81.6%2011.4%2092%2013Q81.6%2014.6%2080%2025Q78.4%2014.6%2068%2013Q78.4%2011.4%2080%201Z%27%2F%3E%3Ccircle%20cx%3D%2756%27%20cy%3D%2713%27%20r%3D%272%27%2F%3E%3Ccircle%20cx%3D%27104%27%20cy%3D%2713%27%20r%3D%272%27%2F%3E%3C%2Fsvg%3E");--fab-bg:#b89a6a;--fab-fg:#202b39;--fab-bd:0 solid transparent;--fab-sh:0 8px 22px rgba(0,0,0,.5);--av-bg:#b89a6a;--av-fg:#202b39}
+html[data-theme="astra"] body{background-color:#202b39;background-attachment:fixed;background-size:360px 360px,auto,auto;background-image:url("data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%27%20viewBox%3D%270%200%20360%20360%27%3E%3Cpath%20d%3D%27M60%2059Q61.32%2068.68%2071%2070Q61.32%2071.32%2060%2081Q58.68%2071.32%2049%2070Q58.68%2068.68%2060%2059Z%27%20fill%3D%27%23B89A6A%27%20opacity%3D%270.55%27%2F%3E%3Cpath%20d%3D%27M250%2034Q250.72%2039.28%20256%2040Q250.72%2040.72%20250%2046Q249.28%2040.72%20244%2040Q249.28%2039.28%20250%2034Z%27%20fill%3D%27%23E4D8C5%27%20opacity%3D%270.4%27%2F%3E%3Cpath%20d%3D%27M310%20177Q311.56%20188.44%20323%20190Q311.56%20191.56%20310%20203Q308.44%20191.56%20297%20190Q308.44%20188.44%20310%20177Z%27%20fill%3D%27%23B89A6A%27%20opacity%3D%270.45%27%2F%3E%3Cpath%20d%3D%27M130%20243Q130.84%20249.16%20137%20250Q130.84%20250.84%20130%20257Q129.16%20250.84%20123%20250Q129.16%20249.16%20130%20243Z%27%20fill%3D%27%23E4D8C5%27%20opacity%3D%270.35%27%2F%3E%3Cpath%20d%3D%27M30%20315Q30.6%20319.4%2035%20320Q30.6%20320.6%2030%20325Q29.4%20320.6%2025%20320Q29.4%20319.4%2030%20315Z%27%20fill%3D%27%23B89A6A%27%20opacity%3D%270.4%27%2F%3E%3Cpath%20d%3D%27M220%20321Q221.08%20328.92%20229%20330Q221.08%20331.08%20220%20339Q218.92%20331.08%20211%20330Q218.92%20328.92%20220%20321Z%27%20fill%3D%27%23B89A6A%27%20opacity%3D%270.35%27%2F%3E%3Ccircle%20cx%3D%27170%27%20cy%3D%27120%27%20r%3D%271.6%27%20fill%3D%27%23E4D8C5%27%20opacity%3D%27.5%27%2F%3E%3Ccircle%20cx%3D%27340%27%20cy%3D%2790%27%20r%3D%271.4%27%20fill%3D%27%23E4D8C5%27%20opacity%3D%27.45%27%2F%3E%3Ccircle%20cx%3D%2790%27%20cy%3D%27180%27%20r%3D%271.5%27%20fill%3D%27%23B89A6A%27%20opacity%3D%27.5%27%2F%3E%3Ccircle%20cx%3D%27200%27%20cy%3D%27210%27%20r%3D%271.3%27%20fill%3D%27%23E4D8C5%27%20opacity%3D%27.4%27%2F%3E%3C%2Fsvg%3E"),radial-gradient(ellipse 90% 60% at 50% -8%,rgba(75,53,72,.8),transparent 70%),linear-gradient(180deg,#202b39,#171f2a)}
+html[data-theme="astra"] .v-heath {--bg:#4b3548;--fg:#e4d8c5;--ti:#b89a6a;--acc:#b89a6a;--on-acc:#202b39}
+html[data-theme="astra"] .v-ochre {--bg:#8c5544;--fg:#f0e4d0;--ti:#ecd9b0;--acc:#202b39;--on-acc:#e4d8c5}
+html[data-theme="astra"] .v-oil   {--bg:#202b39;--fg:#e4d8c5;--ti:#b89a6a;--acc:#b89a6a;--on-acc:#202b39}
+html[data-theme="astra"] .v-willow{--bg:#b89a6a;--fg:#202b39;--ti:#4b3548;--acc:#4b3548;--on-acc:#e4d8c5}
+html[data-theme="astra"] .v-night {--bg:#e4d8c5;--fg:#202b39;--ti:#8c5544;--acc:#4b3548;--on-acc:#e4d8c5}
+html[data-theme="astra"] .win{box-shadow:var(--shadow),inset 0 0 0 1px rgba(255,255,255,.04)}
+html[data-theme="astra"] .hd{letter-spacing:.03em;text-shadow:none;font-size:2.1rem}
+html[data-theme="astra"] .mode .info b{text-shadow:none;font-size:1.4rem}
+html[data-theme="astra"] .logo{text-shadow:none;letter-spacing:.14em;text-transform:uppercase;font-size:1.35rem}
+html[data-theme="astra"] header{border:1px solid rgba(184,154,106,.5)}
+/* значок сайта и «герой» на главной */
+.mark{object-fit:contain;filter:drop-shadow(0 2px 6px rgba(188,88,248,.45))}
+.hero-a{display:flex;align-items:center;gap:1rem;flex-wrap:wrap}
+.hero-a .hero-star{width:68px;height:68px;object-fit:contain;filter:drop-shadow(0 4px 12px rgba(188,88,248,.5))}
+.hero-a .hero-t{flex:1;min-width:180px}
+.hero-a .hero-t h1{margin:0;font-family:var(--disp);font-weight:var(--disp-w);font-size:2.6rem;line-height:1;color:var(--ti);letter-spacing:.06em;text-transform:uppercase}
+.hero-a .hero-t p{margin:.35rem 0 0;opacity:.85}
+.captain{display:flex;align-items:center;gap:.7rem;padding:.55rem .9rem .55rem .55rem;border-radius:999px;background:rgba(0,0,0,.25);border:1px solid color-mix(in srgb,var(--ti) 50%,transparent)}
+.captain img{width:46px;height:46px;border-radius:50%;object-fit:cover;object-position:50% 30%;background:#1a1220;border:2px solid var(--ti)}
+.captain b{display:block;font-family:var(--disp);color:var(--ti);font-size:1rem}
+.captain span{font-size:.85rem;opacity:.85}
+
+/* ======= ТЕМА «Алый и ночь» (Red Gothic: чёрное, алое, готические уголки) ======= */
+html[data-theme="crimson"]{--disp:'UnifrakturCook','Playfair Display',Georgia,serif;--disp-w:700;--r-win:6px;--r-in:8px;--r-btn:6px;--r-bar:10px;--shadow:0 0 22px rgba(255,30,50,.18),0 10px 26px rgba(0,0,0,.65);--border:1px solid rgba(255,42,60,.75);--bow:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 160 26'%3E%3Cpath d='M0 13h58M102 13h58' stroke='black' stroke-width='1.4'/%3E%3Cpath d='M80 2Q82 11 92 13Q82 15 80 24Q78 15 68 13Q78 11 80 2Z'/%3E%3Cpath d='M58 13q6-8 12 0M90 13q6 8 12 0' fill='none' stroke='black' stroke-width='1.4'/%3E%3C/svg%3E");--fab-bg:#b3101f;--fab-fg:#fff;--fab-bd:1px solid #ff2a3c;--fab-sh:0 0 22px rgba(255,30,50,.55);--av-bg:#b3101f;--av-fg:#fff;--emb-a:#ff6b78;--emb-b:#a3111d}
+html[data-theme="crimson"] body{background-color:#07050a;background-attachment:fixed;background-size:300px 300px,auto,auto,auto;background-image:url("data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%27%20viewBox%3D%270%200%20300%20300%27%3E%3Ccircle%20cx%3D%2720%27%20cy%3D%2730%27%20r%3D%270.9%27%20fill%3D%27%23fff%27%20opacity%3D%270.5%27%2F%3E%3Ccircle%20cx%3D%2780%27%20cy%3D%27210%27%20r%3D%270.7%27%20fill%3D%27%23fff%27%20opacity%3D%270.35%27%2F%3E%3Ccircle%20cx%3D%27140%27%20cy%3D%2760%27%20r%3D%271.1%27%20fill%3D%27%23fff%27%20opacity%3D%270.45%27%2F%3E%3Ccircle%20cx%3D%27200%27%20cy%3D%27140%27%20r%3D%270.8%27%20fill%3D%27%23fff%27%20opacity%3D%270.4%27%2F%3E%3Ccircle%20cx%3D%27260%27%20cy%3D%27250%27%20r%3D%271%27%20fill%3D%27%23fff%27%20opacity%3D%270.35%27%2F%3E%3Ccircle%20cx%3D%2740%27%20cy%3D%27120%27%20r%3D%270.6%27%20fill%3D%27%23fff%27%20opacity%3D%270.3%27%2F%3E%3Ccircle%20cx%3D%27120%27%20cy%3D%27260%27%20r%3D%270.9%27%20fill%3D%27%23fff%27%20opacity%3D%270.4%27%2F%3E%3Ccircle%20cx%3D%27280%27%20cy%3D%2740%27%20r%3D%270.7%27%20fill%3D%27%23fff%27%20opacity%3D%270.3%27%2F%3E%3Ccircle%20cx%3D%27180%27%20cy%3D%2720%27%20r%3D%270.6%27%20fill%3D%27%23fff%27%20opacity%3D%270.35%27%2F%3E%3Ccircle%20cx%3D%27230%27%20cy%3D%27200%27%20r%3D%270.5%27%20fill%3D%27%23fff%27%20opacity%3D%270.3%27%2F%3E%3Ccircle%20cx%3D%2760%27%20cy%3D%27280%27%20r%3D%270.6%27%20fill%3D%27%23fff%27%20opacity%3D%270.3%27%2F%3E%3Ccircle%20cx%3D%27150%27%20cy%3D%27170%27%20r%3D%270.5%27%20fill%3D%27%23fff%27%20opacity%3D%270.25%27%2F%3E%3C%2Fsvg%3E"),radial-gradient(ellipse 70% 45% at 85% 0%,rgba(190,16,32,.35),transparent 70%),radial-gradient(ellipse 60% 40% at 8% 100%,rgba(140,10,24,.3),transparent 70%),linear-gradient(#0a070c,#060408)}
+html[data-theme="crimson"] .v-heath{--bg:#12080c;--fg:#ecd5d8;--ti:#ff3345;--acc:#d9141f;--on-acc:#fff}
+html[data-theme="crimson"] .v-ochre{--bg:#8c0f1c;--fg:#ffeaea;--ti:#ffd3d6;--acc:#07050a;--on-acc:#ffd3d6}
+html[data-theme="crimson"] .v-oil{--bg:#0b0709;--fg:#e8d6d8;--ti:#ff4a58;--acc:#d9141f;--on-acc:#fff}
+html[data-theme="crimson"] .v-willow{--bg:#3a0b13;--fg:#f6dde0;--ti:#ff9aa4;--acc:#ff2a3c;--on-acc:#1a0408}
+html[data-theme="crimson"] .v-night{--bg:#050304;--fg:#e6d2d5;--ti:#ff3345;--acc:#d9141f;--on-acc:#fff}
+html[data-theme="crimson"] .win{background:url("data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%27%20viewBox%3D%270%200%2040%2040%27%3E%3Cg%20transform%3D%27%27%3E%3Cpath%20d%3D%27M3%2038V16Q3%203%2016%203H38%27%20fill%3D%27none%27%20stroke%3D%27%23ff2a3c%27%20stroke-width%3D%271.4%27%2F%3E%3Cpath%20d%3D%27M9%2038V20Q9%209%2020%209H38%27%20fill%3D%27none%27%20stroke%3D%27%23ff2a3c%27%20stroke-width%3D%27.8%27%20opacity%3D%27.7%27%2F%3E%3Cpath%20d%3D%27M3%2016Q12%2016%2012%208%27%20fill%3D%27none%27%20stroke%3D%27%23ff2a3c%27%20stroke-width%3D%271.2%27%2F%3E%3Ccircle%20cx%3D%2714%27%20cy%3D%2714%27%20r%3D%271.6%27%20fill%3D%27%23ff2a3c%27%2F%3E%3Cpath%20d%3D%27M20%203Q22%208%2027%208Q22%209%2020%2014Q18%209%2013%208Q18%208%2020%203Z%27%20fill%3D%27%23ff2a3c%27%20opacity%3D%27.0%27%2F%3E%3C%2Fg%3E%3C%2Fsvg%3E") left 4px top 4px/34px no-repeat,url("data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%27%20viewBox%3D%270%200%2040%2040%27%3E%3Cg%20transform%3D%27translate%2840%200%29%20scale%28-1%201%29%27%3E%3Cpath%20d%3D%27M3%2038V16Q3%203%2016%203H38%27%20fill%3D%27none%27%20stroke%3D%27%23ff2a3c%27%20stroke-width%3D%271.4%27%2F%3E%3Cpath%20d%3D%27M9%2038V20Q9%209%2020%209H38%27%20fill%3D%27none%27%20stroke%3D%27%23ff2a3c%27%20stroke-width%3D%27.8%27%20opacity%3D%27.7%27%2F%3E%3Cpath%20d%3D%27M3%2016Q12%2016%2012%208%27%20fill%3D%27none%27%20stroke%3D%27%23ff2a3c%27%20stroke-width%3D%271.2%27%2F%3E%3Ccircle%20cx%3D%2714%27%20cy%3D%2714%27%20r%3D%271.6%27%20fill%3D%27%23ff2a3c%27%2F%3E%3Cpath%20d%3D%27M20%203Q22%208%2027%208Q22%209%2020%2014Q18%209%2013%208Q18%208%2020%203Z%27%20fill%3D%27%23ff2a3c%27%20opacity%3D%27.0%27%2F%3E%3C%2Fg%3E%3C%2Fsvg%3E") right 4px top 4px/34px no-repeat,url("data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%27%20viewBox%3D%270%200%2040%2040%27%3E%3Cg%20transform%3D%27translate%280%2040%29%20scale%281%20-1%29%27%3E%3Cpath%20d%3D%27M3%2038V16Q3%203%2016%203H38%27%20fill%3D%27none%27%20stroke%3D%27%23ff2a3c%27%20stroke-width%3D%271.4%27%2F%3E%3Cpath%20d%3D%27M9%2038V20Q9%209%2020%209H38%27%20fill%3D%27none%27%20stroke%3D%27%23ff2a3c%27%20stroke-width%3D%27.8%27%20opacity%3D%27.7%27%2F%3E%3Cpath%20d%3D%27M3%2016Q12%2016%2012%208%27%20fill%3D%27none%27%20stroke%3D%27%23ff2a3c%27%20stroke-width%3D%271.2%27%2F%3E%3Ccircle%20cx%3D%2714%27%20cy%3D%2714%27%20r%3D%271.6%27%20fill%3D%27%23ff2a3c%27%2F%3E%3Cpath%20d%3D%27M20%203Q22%208%2027%208Q22%209%2020%2014Q18%209%2013%208Q18%208%2020%203Z%27%20fill%3D%27%23ff2a3c%27%20opacity%3D%27.0%27%2F%3E%3C%2Fg%3E%3C%2Fsvg%3E") left 4px bottom 4px/34px no-repeat,url("data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%27%20viewBox%3D%270%200%2040%2040%27%3E%3Cg%20transform%3D%27translate%2840%2040%29%20scale%28-1%20-1%29%27%3E%3Cpath%20d%3D%27M3%2038V16Q3%203%2016%203H38%27%20fill%3D%27none%27%20stroke%3D%27%23ff2a3c%27%20stroke-width%3D%271.4%27%2F%3E%3Cpath%20d%3D%27M9%2038V20Q9%209%2020%209H38%27%20fill%3D%27none%27%20stroke%3D%27%23ff2a3c%27%20stroke-width%3D%27.8%27%20opacity%3D%27.7%27%2F%3E%3Cpath%20d%3D%27M3%2016Q12%2016%2012%208%27%20fill%3D%27none%27%20stroke%3D%27%23ff2a3c%27%20stroke-width%3D%271.2%27%2F%3E%3Ccircle%20cx%3D%2714%27%20cy%3D%2714%27%20r%3D%271.6%27%20fill%3D%27%23ff2a3c%27%2F%3E%3Cpath%20d%3D%27M20%203Q22%208%2027%208Q22%209%2020%2014Q18%209%2013%208Q18%208%2020%203Z%27%20fill%3D%27%23ff2a3c%27%20opacity%3D%27.0%27%2F%3E%3C%2Fg%3E%3C%2Fsvg%3E") right 4px bottom 4px/34px no-repeat,var(--bg);border:var(--border)}
+html[data-theme="crimson"] .hd,html[data-theme="crimson"] .mode .info b,html[data-theme="crimson"] .logo,html[data-theme="crimson"] .win h3{text-shadow:0 0 14px rgba(255,42,60,.45);letter-spacing:.02em}
+html[data-theme="crimson"] .hd{font-size:2.3rem;border-bottom:1px solid rgba(255,42,60,.5)}
+html[data-theme="crimson"] .logo{font-size:1.9rem}
+html[data-theme="crimson"] .fr{filter:drop-shadow(0 0 9px rgba(255,42,60,.45))}
+html[data-theme="crimson"] .fr .fl{stroke:#ff2a3c}
+html[data-theme="crimson"] header{border:1px solid rgba(255,42,60,.7)}
+html[data-theme="crimson"] .emb{filter:drop-shadow(0 0 5px rgba(255,42,60,.8))}
+
+/* ======= ТЕМА «Эклипс» (Eclipse Royale: индиго, золото, звёзды, двойные рамки) ======= */
+html[data-theme="eclipse"]{--disp:'Cormorant Garamond',Georgia,serif;--disp-w:700;--r-win:4px;--r-in:6px;--r-btn:4px;--r-bar:6px;--shadow:0 12px 30px rgba(8,6,40,.6);--border:1px solid rgba(232,201,138,.7);--bow:url("data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%27%20viewBox%3D%270%200%20160%2026%27%3E%3Cpath%20d%3D%27M0%2013h60M100%2013h60%27%20stroke%3D%27black%27%20stroke-width%3D%271.2%27%2F%3E%3Cpath%20d%3D%27M80%201Q82%2011%2092%2013Q82%2015%2080%2025Q78%2015%2068%2013Q78%2011%2080%201Z%27%2F%3E%3Cpath%20d%3D%27M60%209v8M100%209v8%27%20stroke%3D%27black%27%20stroke-width%3D%271.2%27%2F%3E%3Ccircle%20cx%3D%2752%27%20cy%3D%2713%27%20r%3D%271.6%27%2F%3E%3Ccircle%20cx%3D%27108%27%20cy%3D%2713%27%20r%3D%271.6%27%2F%3E%3C%2Fsvg%3E");--fab-bg:#e8c98a;--fab-fg:#1a1648;--fab-bd:0 solid transparent;--fab-sh:0 8px 22px rgba(0,0,0,.5);--av-bg:#e8c98a;--av-fg:#1a1648;--emb-a:#f6e3b4;--emb-b:#b08d4a}
+html[data-theme="eclipse"] body{background-color:#241f5c;background-attachment:fixed;background-size:340px 340px,auto,auto;background-image:url("data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%27%20viewBox%3D%270%200%20340%20340%27%3E%3Cpath%20d%3D%27M50%2050Q51.2%2058.8%2060%2060Q51.2%2061.2%2050%2070Q48.8%2061.2%2040%2060Q48.8%2058.8%2050%2050Z%27%20fill%3D%27%23E8C98A%27%20opacity%3D%270.7%27%2F%3E%3Cpath%20d%3D%27M240%2034Q240.72%2039.28%20246%2040Q240.72%2040.72%20240%2046Q239.28%2040.72%20234%2040Q239.28%2039.28%20240%2034Z%27%20fill%3D%27%23fff%27%20opacity%3D%270.5%27%2F%3E%3Cpath%20d%3D%27M300%20168Q301.44%20178.56%20312%20180Q301.44%20181.44%20300%20192Q298.56%20181.44%20288%20180Q298.56%20178.56%20300%20168Z%27%20fill%3D%27%23E8C98A%27%20opacity%3D%270.6%27%2F%3E%3Cpath%20d%3D%27M120%20233Q120.84%20239.16%20127%20240Q120.84%20240.84%20120%20247Q119.16%20240.84%20113%20240Q119.16%20239.16%20120%20233Z%27%20fill%3D%27%23fff%27%20opacity%3D%270.45%27%2F%3E%3Cpath%20d%3D%27M30%20305Q30.6%20309.4%2035%20310Q30.6%20310.6%2030%20315Q29.4%20310.6%2025%20310Q29.4%20309.4%2030%20305Z%27%20fill%3D%27%23E8C98A%27%20opacity%3D%270.5%27%2F%3E%3Cpath%20d%3D%27M210%20291Q211.08%20298.92%20219%20300Q211.08%20301.08%20210%20309Q208.92%20301.08%20201%20300Q208.92%20298.92%20210%20291Z%27%20fill%3D%27%23E8C98A%27%20opacity%3D%270.5%27%2F%3E%3Ccircle%20cx%3D%27160%27%20cy%3D%27100%27%20r%3D%271.3%27%20fill%3D%27%23fff%27%20opacity%3D%27.55%27%2F%3E%3Ccircle%20cx%3D%2790%27%20cy%3D%27150%27%20r%3D%271.3%27%20fill%3D%27%23fff%27%20opacity%3D%27.55%27%2F%3E%3Ccircle%20cx%3D%27280%27%20cy%3D%2790%27%20r%3D%271.3%27%20fill%3D%27%23fff%27%20opacity%3D%27.55%27%2F%3E%3Ccircle%20cx%3D%27200%27%20cy%3D%27200%27%20r%3D%271.3%27%20fill%3D%27%23fff%27%20opacity%3D%27.55%27%2F%3E%3Ccircle%20cx%3D%2720%27%20cy%3D%27200%27%20r%3D%271.3%27%20fill%3D%27%23fff%27%20opacity%3D%27.55%27%2F%3E%3Ccircle%20cx%3D%27310%27%20cy%3D%27300%27%20r%3D%271.3%27%20fill%3D%27%23fff%27%20opacity%3D%27.55%27%2F%3E%3Ccircle%20cx%3D%27150%27%20cy%3D%27320%27%20r%3D%271.3%27%20fill%3D%27%23fff%27%20opacity%3D%27.55%27%2F%3E%3Ccircle%20cx%3D%27250%27%20cy%3D%27250%27%20r%3D%271.3%27%20fill%3D%27%23fff%27%20opacity%3D%27.55%27%2F%3E%3C%2Fsvg%3E"),radial-gradient(ellipse 80% 55% at 50% 0%,rgba(130,115,215,.55),transparent 70%),linear-gradient(180deg,#2b2766,#1a1648 70%,#120f38)}
+html[data-theme="eclipse"] .v-heath{--bg:#2a2563;--fg:#efe6ff;--ti:#e8c98a;--acc:#e8c98a;--on-acc:#1a1648}
+html[data-theme="eclipse"] .v-ochre{--bg:#e8c98a;--fg:#241f5c;--ti:#2f2878;--acc:#2f2878;--on-acc:#f4e9ff}
+html[data-theme="eclipse"] .v-oil{--bg:#1a1648;--fg:#e6dcff;--ti:#e8c98a;--acc:#e8c98a;--on-acc:#1a1648}
+html[data-theme="eclipse"] .v-willow{--bg:#6a5fc0;--fg:#fff;--ti:#ffe6a8;--acc:#1a1648;--on-acc:#ffe6a8}
+html[data-theme="eclipse"] .v-night{--bg:#100d33;--fg:#e6dcff;--ti:#ffd98a;--acc:#e8c98a;--on-acc:#100d33}
+html[data-theme="eclipse"] .win{box-shadow:var(--shadow),inset 0 0 0 4px var(--bg),inset 0 0 0 5px color-mix(in srgb,var(--ti) 60%,transparent)}
+html[data-theme="eclipse"] .hd{font-style:italic;font-size:2.4rem;letter-spacing:.01em;text-shadow:none}
+html[data-theme="eclipse"] .mode .info b,html[data-theme="eclipse"] .logo{font-style:italic;text-shadow:none}
+html[data-theme="eclipse"] .logo{font-size:1.8rem}
+html[data-theme="eclipse"] header{border:1px solid rgba(232,201,138,.6)}
+
+/* ======= ТЕМА «Занавес» (Cuztomize overlay: бордо, золото, шторы со свагами) ======= */
+html[data-theme="curtain"]{--disp:'Cinzel','Cormorant Garamond',Georgia,serif;--disp-w:700;--r-win:14px;--r-in:8px;--r-btn:8px;--r-bar:14px;--shadow:0 12px 28px rgba(15,2,10,.6);--border:2px solid #d9b277;--bow:url("data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%27%20viewBox%3D%270%200%20160%2026%27%3E%3Cpath%20d%3D%27M0%2013h56M104%2013h56%27%20stroke%3D%27black%27%20stroke-width%3D%271.4%27%2F%3E%3Cpath%20d%3D%27M80%203C70%203%2062%209%2056%2013c6%204%2014%2010%2024%2010s18-6%2024-10C98%209%2090%203%2080%203Z%27%2F%3E%3Ccircle%20cx%3D%2780%27%20cy%3D%2713%27%20r%3D%273.2%27%20fill%3D%27white%27%2F%3E%3C%2Fsvg%3E");--fab-bg:#e3c28a;--fab-fg:#3a0a1c;--fab-bd:2px solid #7a1535;--fab-sh:0 6px 18px rgba(0,0,0,.55);--av-bg:#e3c28a;--av-fg:#3a0a1c;--emb-a:#f6e3b4;--emb-b:#b8903e}
+html[data-theme="curtain"] body{background-color:#2a0b1c;background-attachment:fixed;background-repeat:repeat-x,repeat,no-repeat;background-position:top center,0 0,0 0;background-size:240px 76px,60px 60px,auto;background-image:url("data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%27%20viewBox%3D%270%200%20120%2064%27%20preserveAspectRatio%3D%27none%27%3E%3Cpath%20d%3D%27M0%200H120V18Q105%2052%2090%2018Q75%2052%2060%2018Q45%2052%2030%2018Q15%2052%200%2018Z%27%20fill%3D%27%237a1535%27%2F%3E%3Cpath%20d%3D%27M0%2018Q15%2052%2030%2018Q45%2052%2060%2018Q75%2052%2090%2018Q105%2052%20120%2018%27%20fill%3D%27none%27%20stroke%3D%27%23e3c28a%27%20stroke-width%3D%271.6%27%2F%3E%3Cpath%20d%3D%27M0%208Q15%2040%2030%208Q45%2040%2060%208Q75%2040%2090%208Q105%2040%20120%208%27%20fill%3D%27none%27%20stroke%3D%27%23a8284b%27%20stroke-width%3D%271.2%27%2F%3E%3Ccircle%20cx%3D%2730%27%20cy%3D%2734%27%20r%3D%272%27%20fill%3D%27%23e3c28a%27%2F%3E%3Ccircle%20cx%3D%2790%27%20cy%3D%2734%27%20r%3D%272%27%20fill%3D%27%23e3c28a%27%2F%3E%3Cpath%20d%3D%27M60%2020v10%27%20stroke%3D%27%23e3c28a%27%20stroke-width%3D%271.2%27%2F%3E%3Cpath%20d%3D%27M57%2030h6l-1%2010h-4z%27%20fill%3D%27%23e3c28a%27%2F%3E%3C%2Fsvg%3E"),url("data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%27%20viewBox%3D%270%200%2060%2060%27%3E%3Cpath%20d%3D%27M30%200L60%2030L30%2060L0%2030Z%27%20fill%3D%27none%27%20stroke%3D%27%23e3c28a%27%20stroke-width%3D%271%27%20opacity%3D%27.1%27%2F%3E%3C%2Fsvg%3E"),radial-gradient(ellipse 80% 60% at 50% 0%,rgba(122,21,53,.55),transparent 70%)}
+html[data-theme="curtain"] .v-heath{--bg:#5a1030;--fg:#f6e6d2;--ti:#e3c28a;--acc:#e3c28a;--on-acc:#3a0a1c}
+html[data-theme="curtain"] .v-ochre{--bg:#e3c28a;--fg:#3a0a1c;--ti:#6b1230;--acc:#6b1230;--on-acc:#f6e6d2}
+html[data-theme="curtain"] .v-oil{--bg:#2a0b1c;--fg:#efd9c4;--ti:#e3c28a;--acc:#e3c28a;--on-acc:#2a0b1c}
+html[data-theme="curtain"] .v-willow{--bg:#7d1b3c;--fg:#fbeee0;--ti:#f3d9a0;--acc:#2a0b1c;--on-acc:#f3d9a0}
+html[data-theme="curtain"] .v-night{--bg:#f3dfc8;--fg:#3a0a1c;--ti:#7d1b3c;--acc:#5a1030;--on-acc:#f6e6d2}
+html[data-theme="curtain"] .win{box-shadow:var(--shadow),inset 0 0 0 4px var(--bg),inset 0 0 0 5px color-mix(in srgb,var(--ti) 55%,transparent)}
+html[data-theme="curtain"] .hd{font-size:1.9rem;letter-spacing:.06em;text-shadow:none}
+html[data-theme="curtain"] .mode .info b,html[data-theme="curtain"] .logo{text-shadow:none;letter-spacing:.08em}
+html[data-theme="curtain"] .logo{font-size:1.4rem}
+html[data-theme="curtain"] header{margin-top:3rem;border:2px solid #d9b277}
+
+/* ===== Эмблемы-иконки (готические значки, маленькие) ===== */
+.emb{position:absolute;left:50%;top:0;width:30px;height:30px;transform:translate(-50%,-52%);z-index:2;pointer-events:none;display:block;
+  -webkit-mask:var(--ic) center/contain no-repeat;mask:var(--ic) center/contain no-repeat;
+  background:linear-gradient(160deg,var(--emb-a,#f6e3b4),var(--emb-b,#b08d4a))}
+.etile .emb{position:static;transform:none;width:34px;height:34px}
+.ebox .etile .emb{width:26px;height:26px}
+.ebox .etile .txt{height:26px}
+.etile .txt{height:34px}
+/* ===== Y2K-блёстки у рамок ===== */
+.fr .spk{position:absolute;z-index:2;width:var(--s);height:var(--s);transform:translate(-50%,-50%);pointer-events:none;background:var(--ti)}
+.fr .spk.s{clip-path:polygon(50% 0,58% 42%,100% 50%,58% 58%,50% 100%,42% 58%,0 50%,42% 42%)}
+.fr .spk.p{clip-path:polygon(40% 0,60% 0,60% 40%,100% 40%,100% 60%,60% 60%,60% 100%,40% 100%,40% 60%,0 60%,0 40%,40% 40%)}
+.fr .spk.d{border-radius:50%;background:var(--acc)}
+.fr .spk.q{clip-path:polygon(50% 0,100% 50%,50% 100%,0 50%);background:var(--acc)}
+.fr .fx{fill:none;stroke:var(--acc);stroke-width:1.4;vector-effect:non-scaling-stroke}
+.fr .fx.f{fill:var(--ti);stroke:none}
+.fr .fl{stroke-width:2}
+.fr{filter:none}
+.fr .ff{filter:drop-shadow(3px 5px 0 rgba(0,0,0,.35))}
+.ftile svg .fx,.ftile svg .fl2{display:none}
+/* ===== Навигация: боковой ажурный список (по мотивам Stream Schedule) ===== */
+nav .lbl{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+nav .nstar{display:none}
+@media(min-width:840px){
+  body{padding-left:226px}
+  nav,nav.win{left:.9rem;top:.9rem;bottom:.9rem;width:200px;padding:7.2rem .2rem 0;gap:.55rem;border-radius:var(--r-bar);background:transparent;border:none;box-shadow:none;overflow:visible;align-items:stretch}
+  nav button{flex-direction:row;align-items:center;justify-content:flex-start;gap:.65rem;min-width:0;width:100%;height:50px;padding:0 1rem 0 .45rem;opacity:1;font-size:.82rem;letter-spacing:.08em;position:relative;
+    border:1.5px solid var(--ti);border-radius:999px;background:color-mix(in srgb,var(--bg) 92%,transparent);box-shadow:3px 4px 0 rgba(0,0,0,.35);transition:transform .15s,box-shadow .15s}
+  nav button::before{content:"";position:absolute;inset:3px;border-radius:999px;border:1px solid color-mix(in srgb,var(--ti) 45%,transparent);pointer-events:none}
+  nav button:hover{transform:translateX(5px)}
+  nav .pill{width:38px;height:38px;border-radius:50%;flex:none;border:1.5px solid var(--ti);background:transparent;color:var(--ti)}
+  nav button.on{background:var(--acc);color:var(--on-acc);transform:translateX(10px)}
+  nav button.on .pill{background:var(--on-acc);color:var(--acc);border-color:var(--on-acc)}
+  nav .nstar{display:block;position:absolute;right:11px;top:50%;width:11px;height:11px;transform:translateY(-50%);background:var(--ti);clip-path:polygon(50% 0,58% 42%,100% 50%,58% 58%,50% 100%,42% 58%,0 50%,42% 42%)}
+  nav button.on .nstar{background:var(--on-acc)}
+  nav .count{top:-3px;right:-3px}
+}
+html[data-theme="crimson"] nav button{box-shadow:0 0 14px rgba(255,42,60,.3)}
+html[data-theme="crimson"] nav button.on{box-shadow:0 0 20px rgba(255,42,60,.65)}
+html[data-theme="crimson"] .fr .ff{filter:drop-shadow(0 0 8px rgba(255,42,60,.5))}
+/* ===== Обложка подрезается по форме рамки ===== */
+.fr .pic{margin-top:calc(var(--pu,0)*-140% + 1.4%);margin-inline:var(--pm,0);border-radius:var(--prad,6px);box-shadow:inset 0 0 0 1px color-mix(in srgb,var(--ti) 60%,transparent)}
+.fr.f1{--pu:.13;--prad:50% 50% 8px 8px/58% 58% 8px 8px;--pm:-.5%}
+.fr.f2{--pu:.05;--prad:6px;--pm:-2.5%}
+.fr.f3{--pu:.17;--prad:50% 50% 6px 6px/56% 56% 6px 6px}
+.fr.f4{--pu:.054;--prad:8px;--pm:-4.5%}
+.fr.f5{--pu:.013;--prad:6px;--pm:-4.5%}
+.fr.f6{--pu:.05;--prad:4px;--pm:0}
+.fr.f7{--pu:.17;--prad:50% 50% 6px 6px/56% 56% 6px 6px}
+.fr.f8{--pu:.2;--prad:50% 50% 6px 6px/52% 52% 6px 6px;--pm:-2%}

@@ -3,14 +3,16 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Кастомки Инкли</title>
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect x='7' y='7' width='54' height='54' rx='16' fill='%23000' opacity='.5'/%3E%3Crect x='3' y='3' width='54' height='54' rx='16' fill='%23bb7935'/%3E%3Ccircle cx='30' cy='17' r='7.5' fill='%2308080a'/%3E%3Crect x='22.5' y='27' width='15' height='24' rx='5' fill='%2308080a'/%3E%3C/svg%3E">
+<title>Астра</title>
+<meta name="theme-color" content="#202B39">
+<link rel="icon" type="image/png" href="assets/favicon.png">
+<link rel="apple-touch-icon" href="assets/logo.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="preconnect" href="https://cdn.jsdelivr.net">
 <link rel="preconnect" href="https://agqbnqwecvxswddicqal.supabase.co" crossorigin>
-<link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Chango&family=Rubik:wght@400;500;700&family=Cormorant+Garamond:wght@600;700&family=Playfair+Display:wght@700&family=Fredoka:wght@500;600&family=Bungee&family=Kaushan+Script&display=swap" onload="this.onload=null;this.rel='stylesheet'">
-<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Chango&family=Rubik:wght@400;500;700&family=Cormorant+Garamond:wght@600;700&family=Playfair+Display:wght@700&family=Fredoka:wght@500;600&family=Bungee&family=Kaushan+Script&display=swap"></noscript>
+<link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Lora:wght@500;600;700&family=Rubik:wght@400;500;700&family=UnifrakturCook:wght@700&family=Cormorant+Garamond:ital,wght@0,600;0,700;1,600;1,700&family=Cinzel:wght@500;700&family=Playfair+Display:wght@700&display=swap" onload="this.onload=null;this.rel='stylesheet'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Lora:wght@500;600;700&family=Rubik:wght@400;500;700&family=UnifrakturCook:wght@700&family=Cormorant+Garamond:ital,wght@0,600;0,700;1,600;1,700&family=Cinzel:wght@500;700&family=Playfair+Display:wght@700&display=swap"></noscript>
 <link rel="stylesheet" href="css/style.css">
 <link rel="stylesheet" href="css/mascot.css">
 </head>
@@ -18,7 +20,7 @@
 
 <header class="win v-night">
   <div class="brand" onclick="go('home')">
-    <svg class="mark" viewBox="0 0 64 64" aria-hidden="true"><rect x="7" y="7" width="54" height="54" rx="16" fill="#000" opacity=".5"/><rect x="3" y="3" width="54" height="54" rx="16" fill="var(--acc)"/><circle cx="30" cy="17" r="7.5" fill="var(--bg)"/><rect x="22.5" y="27" width="15" height="24" rx="5" fill="var(--bg)"/></svg>
+    <img class="mark" src="assets/logo.png" alt="" width="42" height="42">
     <div class="logo" id="siteName"></div>
   </div>
   <div class="sp"></div>
@@ -40,7 +42,7 @@
 <div id="mascot" data-state="open">
   <div class="m-bubble" role="status" aria-live="polite">
     <img class="m-face" alt="" width="46" height="46">
-    <div class="m-body"><b class="m-name">Альфа</b><span class="m-text"></span></div>
+    <div class="m-body"><b class="m-name">Альфа · капитан сайта</b><span class="m-text"></span></div>
   </div>
   <div class="m-wrap">
     <button class="m-card" type="button" aria-label="Альфа. Нажми, чтобы она что-нибудь сказала"></button>
@@ -52,6 +54,7 @@
 <script defer src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2/dist/umd/supabase.min.js"></script>
 <script defer src="js/config.js"></script>
 <script defer src="js/i18n.js"></script>
+<script defer src="js/icons.js"></script>
 <script defer src="js/app.js"></script>
 <script defer src="js/mascot.js"></script>
 </body>
