@@ -1,235 +1,73 @@
 <!DOCTYPE html>
-<html lang="ru">
+<html lang="ru" data-theme="rug">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Мой сайт — вход через Twitch</title>
-<style>
-  :root {
-    --bg: #0e0e10;
-    --panel: #18181b;
-    --accent: #9147ff;
-    --accent-hover: #772ce8;
-    --text: #efeff1;
-    --text-dim: #adadb8;
-  }
-  * { box-sizing: border-box; }
-  body {
-    margin: 0;
-    min-height: 100vh;
-    background: var(--bg);
-    color: var(--text);
-    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    padding: 16px;
-  }
-  .card {
-    background: var(--panel);
-    border-radius: 12px;
-    padding: 40px 32px;
-    width: 100%;
-    max-width: 360px;
-    text-align: center;
-    box-shadow: 0 10px 40px rgba(0,0,0,0.4);
-  }
-  h1 {
-    font-size: 20px;
-    margin: 0 0 8px;
-  }
-  p.sub {
-    color: var(--text-dim);
-    font-size: 14px;
-    margin: 0 0 28px;
-  }
-  .btn {
-    display: inline-flex;
-    align-items: center;
-    justify-content: center;
-    gap: 10px;
-    width: 100%;
-    padding: 12px 16px;
-    background: var(--accent);
-    color: white;
-    border: none;
-    border-radius: 6px;
-    font-size: 15px;
-    font-weight: 600;
-    cursor: pointer;
-    transition: background 0.15s ease;
-  }
-  .btn:hover { background: var(--accent-hover); }
-  .btn svg { width: 20px; height: 20px; }
-
-  .profile {
-    display: none;
-  }
-  .profile.visible { display: block; }
-  .profile img {
-    width: 80px;
-    height: 80px;
-    border-radius: 50%;
-    border: 3px solid var(--accent);
-    margin-bottom: 16px;
-  }
-  .profile h2 {
-    margin: 0 0 4px;
-    font-size: 18px;
-  }
-  .profile p {
-    color: var(--text-dim);
-    font-size: 13px;
-    margin: 0 0 24px;
-  }
-  .logout-btn {
-    background: transparent;
-    color: var(--text-dim);
-    border: 1px solid #3a3a3d;
-  }
-  .logout-btn:hover { background: #2a2a2e; color: var(--text); }
-
-  .login-view.hidden { display: none; }
-
-  .config-warning {
-    background: #3a2a00;
-    border: 1px solid #806000;
-    color: #ffd98a;
-    font-size: 12px;
-    padding: 10px 12px;
-    border-radius: 6px;
-    margin-top: 20px;
-    text-align: left;
-    line-height: 1.5;
-  }
-</style>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Астра — Кастомки Инкли | Галерея рисунков</title>
+<meta name="description" content="Астра — Кастомки Инкли. Творческая площадка для художников: галерея рисунков, кастомные работы и совместное творчество.">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://1m1lk1-create.github.io/BetaCustom/">
+<meta property="og:title" content="Астра — Кастомки Инкли">
+<meta property="og:description" content="Творческая площадка для художников: галерея рисунков, кастомные работы и совместное творчество.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://1m1lk1-create.github.io/BetaCustom/">
+<meta property="og:image" content="https://1m1lk1-create.github.io/BetaCustom/assets/logo.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Астра — Кастомки Инкли">
+<meta name="twitter:description" content="Галерея рисунков, кастомные работы и совместное творчество.">
+<meta name="twitter:image" content="https://1m1lk1-create.github.io/BetaCustom/assets/logo.png">
+<meta name="theme-color" content="#202B39">
+<link rel="icon" type="image/png" href="assets/favicon.png">
+<link rel="apple-touch-icon" href="assets/logo.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="preconnect" href="https://cdn.jsdelivr.net">
+<link rel="preconnect" href="https://agqbnqwecvxswddicqal.supabase.co" crossorigin>
+<link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Lora:wght@500;600;700&family=Rubik:wght@400;500;700&family=UnifrakturCook:wght@700&family=Cormorant+Garamond:ital,wght@0,600;0,700;1,600;1,700&family=Cinzel:wght@500;700&family=Playfair+Display:wght@700&display=swap" onload="this.onload=null;this.rel='stylesheet'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Lora:wght@500;600;700&family=Rubik:wght@400;500;700&family=UnifrakturCook:wght@700&family=Cormorant+Garamond:ital,wght@0,600;0,700;1,600;1,700&family=Cinzel:wght@500;700&family=Playfair+Display:wght@700&display=swap"></noscript>
+<link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="css/mascot.css">
 </head>
 <body>
 
-<div class="card">
-
-  <!-- Login view -->
-  <div class="login-view" id="loginView">
-    <h1>Добро пожаловать</h1>
-    <p class="sub">Войдите, используя свой аккаунт Twitch</p>
-    <button class="btn" id="twitchLoginBtn">
-      <svg viewBox="0 0 24 24" fill="white"><path d="M11.64 5.93H13.07V10.21H11.64M15.57 5.93H17V10.21H15.57M7 2L3.43 5.57V18.43H7.71V22L11.29 18.43H14.14L20.57 12V2M19.14 11.29L16.29 14.14H13.43L10.93 16.64V14.14H7.71V3.43H19.14Z"/></svg>
-      Войти через Twitch
-    </button>
-    <div class="config-warning" id="configWarning"></div>
+<header class="win v-night">
+  <div class="brand" onclick="go('home')">
+    <img class="mark" src="assets/logo.png" alt="" width="42" height="42">
+    <div class="logo" id="siteName"></div>
   </div>
+  <div class="sp"></div>
+  <button class="btn text sm" id="langBtn"></button>
+  <span id="whoami" class="row" style="gap:.5rem"></span>
+  <button class="ib hidden" id="logoutBtn" aria-label="logout"></button>
+</header>
 
-  <!-- Profile view (shown after successful login) -->
-  <div class="profile" id="profileView">
-    <img id="profileAvatar" src="" alt="Аватар">
-    <h2 id="profileName"></h2>
-    <p id="profileLogin"></p>
-    <button class="btn logout-btn" id="logoutBtn">Выйти</button>
+<main id="app"><div class="boot"><img class="boot-face" id="bootFace" alt=""></div></main>
+<script>
+/* случайное лицо Альфы для экрана загрузки (показывается ещё до загрузки скриптов) */
+(function(){var f=['peace','shades','peek','heart','sleep'];var n=f[Math.floor(Math.random()*f.length)];window.BOOT_FACE=n;document.getElementById('bootFace').src='assets/mascot/faces/'+n+'.webp';})();
+</script>
+<div id="navHost"></div>
+<div id="fabHost"></div>
+<div class="lb hidden" id="lb" onclick="this.classList.add('hidden')"><img id="lbImg" alt=""></div>
+
+<!-- ═══════════════ АЛЬФА (маскот) ═══════════════ -->
+<div id="mascot" data-state="open">
+  <div class="m-bubble" role="status" aria-live="polite">
+    <img class="m-face" alt="" width="46" height="46">
+    <div class="m-body"><b class="m-name">Альфа · капитан сайта</b><span class="m-text"></span></div>
   </div>
-
+  <div class="m-wrap">
+    <button class="m-card" type="button" aria-label="Альфа. Нажми, чтобы она что-нибудь сказала"></button>
+    <button class="m-close" type="button" aria-label="Свернуть Альфу">×</button>
+  </div>
+  <button class="m-mini" type="button" aria-label="Показать Альфу"></button>
 </div>
 
-<script>
-/* ============================================================
-   НАСТРОЙКА
-   ============================================================
-   1. Зарегистрируйте приложение на https://dev.twitch.tv/console/apps
-   2. В поле "OAuth Redirect URLs" укажите ТОЧНО тот адрес, с которого
-      вы открываете эту страницу (например http://localhost:3000
-      или http://localhost:5500/index.html — должно совпадать 1 в 1,
-      включая протокол, порт и путь).
-   3. Вставьте сюда свой Client ID.
-   ============================================================ */
-const CLIENT_ID = "f2iuvzjvvmx569yo4rs8xyr2eon0uc";
-const REDIRECT_URI = window.location.origin + window.location.pathname;
-const SCOPES = ["user:read:email"]; // можно добавить другие scope при необходимости
-
-/* ============================================================ */
-
-const loginView = document.getElementById("loginView");
-const profileView = document.getElementById("profileView");
-const configWarning = document.getElementById("configWarning");
-const twitchLoginBtn = document.getElementById("twitchLoginBtn");
-const logoutBtn = document.getElementById("logoutBtn");
-
-if (CLIENT_ID.startsWith("ВСТАВЬТЕ")) {
-  configWarning.style.display = "block";
-  configWarning.textContent =
-    "⚠ Не настроен CLIENT_ID. Откройте index.html и вставьте Client ID вашего приложения из dev.twitch.tv/console/apps. " +
-    "Redirect URL для этого приложения: " + REDIRECT_URI;
-}
-
-twitchLoginBtn.addEventListener("click", () => {
-  const authUrl = "https://id.twitch.tv/oauth2/authorize" +
-    "?client_id=" + encodeURIComponent(CLIENT_ID) +
-    "&redirect_uri=" + encodeURIComponent(REDIRECT_URI) +
-    "&response_type=token" +
-    "&scope=" + encodeURIComponent(SCOPES.join(" "));
-  window.location.href = authUrl;
-});
-
-logoutBtn.addEventListener("click", () => {
-  localStorage.removeItem("twitch_user");
-  showLogin();
-});
-
-function showLogin() {
-  loginView.classList.remove("hidden");
-  profileView.classList.remove("visible");
-}
-
-function showProfile(user) {
-  loginView.classList.add("hidden");
-  profileView.classList.add("visible");
-  document.getElementById("profileAvatar").src = user.profile_image_url;
-  document.getElementById("profileName").textContent = user.display_name;
-  document.getElementById("profileLogin").textContent = "@" + user.login;
-}
-
-// Twitch implicit flow возвращает токен в hash-фрагменте URL: #access_token=...&...
-async function handleRedirect() {
-  const hash = window.location.hash;
-  if (!hash || !hash.includes("access_token")) {
-    // Возможно пользователь уже залогинен (данные в localStorage)
-    const saved = localStorage.getItem("twitch_user");
-    if (saved) showProfile(JSON.parse(saved));
-    return;
-  }
-
-  const params = new URLSearchParams(hash.substring(1));
-  const accessToken = params.get("access_token");
-  if (!accessToken) return;
-
-  // Убираем токен из адресной строки (чтобы не светился в истории)
-  window.history.replaceState({}, document.title, window.location.pathname);
-
-  try {
-    const res = await fetch("https://api.twitch.tv/helix/users", {
-      headers: {
-        "Authorization": "Bearer " + accessToken,
-        "Client-Id": CLIENT_ID
-      }
-    });
-    if (!res.ok) throw new Error("Twitch API error: " + res.status);
-    const data = await res.json();
-    const user = data.data[0];
-
-    // Сохраняем нужные нам поля (имя и аватар)
-    const userData = {
-      login: user.login,
-      display_name: user.display_name,
-      profile_image_url: user.profile_image_url
-    };
-    localStorage.setItem("twitch_user", JSON.stringify(userData));
-    showProfile(userData);
-  } catch (err) {
-    console.error(err);
-    alert("Не удалось получить данные профиля. Проверьте консоль.");
-  }
-}
-
-handleRedirect();
-</script>
-
+<script defer src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2/dist/umd/supabase.min.js"></script>
+<script defer src="js/config.js"></script>
+<script defer src="js/i18n.js"></script>
+<script defer src="js/icons.js"></script>
+<script defer src="js/app.js"></script>
+<script defer src="js/mascot.js"></script>
 </body>
 </html>
