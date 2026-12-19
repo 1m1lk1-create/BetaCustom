@@ -258,6 +258,10 @@ function authView(){
       <button class="btn full" style="margin-top:.7rem" ${authBusy?'disabled':''}>${reg?t('create'):t('enter')}</button>
     </form>
     <div class="muted" style="text-align:center;margin:.9rem 0 .6rem;letter-spacing:.14em;text-transform:uppercase;font-size:.7rem">${t('or')}</div>
+    <button class="btn full" style="background:#9147ff;border-color:#9147ff" onclick="loginWithTwitch()" ${authBusy?'disabled':''}>
+      <svg viewBox="0 0 24 24" width="18" height="18" style="vertical-align:-4px;margin-right:.4rem" fill="currentColor"><path d="M11.64 5.93H13.07V10.21H11.64M15.57 5.93H17V10.21H15.57M7 2L3.43 5.57V18.43H7.71V22L11.29 18.43H14.14L20.57 12V2M19.14 11.29L16.29 14.14H13.43L10.93 16.64V14.14H7.71V3.43H19.14Z"/></svg>${t('twitchBtn')}
+    </button>
+    <div class="muted" style="text-align:center;margin:.9rem 0 .6rem;letter-spacing:.14em;text-transform:uppercase;font-size:.7rem">${t('or')}</div>
     <button class="btn outline full" onclick="enterGuest()" ${authBusy?'disabled':''}>${t('guestBtn')}</button>
     <p class="muted" style="margin:.6rem 0 0;text-align:center">${t('guestNote')}</p>
     <p class="muted" style="margin:1rem 0 0">${reg?t('haveacc'):t('noacc')}
@@ -1001,6 +1005,17 @@ function authErr(err){
   else if(/disabled|not allowed/i.test(m)) msg = t('signupOff');
   else msg = m || t('bad');
   return msg === m || !m ? msg : `${msg}  [${m}]`;     // в скобках — исходный ответ Supabase для диагностики
+}
+async function loginWithTwitch(){
+  if(authBusy || !sb) return;
+  authBusy = true; render();
+  const {error} = await sb.auth.signInWithOAuth({
+    provider: 'twitch',
+    options: { redirectTo: window.location.origin + window.location.pathname }
+  });
+  if(error){ authBusy = false; flash = {type:'err', text: authErr(error)}; render(); }
+  // при успехе браузер уходит на Twitch, сюда возврата не будет —
+  // после входа Twitch вернёт пользователя обратно на redirectTo
 }
 async function submitAuth(e){
   e.preventDefault();
